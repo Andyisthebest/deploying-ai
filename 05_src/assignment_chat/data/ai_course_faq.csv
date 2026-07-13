@@ -1,0 +1,21 @@
+topic,question,answer
+RAG,What is retrieval-augmented generation?,Retrieval-augmented generation retrieves relevant information from an external source before a language model generates an answer. It is useful for grounding responses in private domain-specific or frequently updated information.
+RAG,How is RAG different from finetuning?,RAG supplies information at inference time without changing model parameters. Finetuning changes model weights to alter capabilities behaviour tone or formatting.
+Finetuning,What is supervised finetuning?,Supervised finetuning trains a pretrained model on labelled input-output examples so that it learns a target task or response pattern.
+Finetuning,What is PEFT?,Parameter-efficient finetuning updates only a small number of added or selected parameters reducing memory and computation compared with full-model finetuning.
+Finetuning,What is LoRA?,Low-rank adaptation is a PEFT method that trains small low-rank matrices associated with model layers while keeping the original model weights frozen.
+Agents,What is an AI agent?,An AI agent combines a model with an environment tools planning actions and feedback. It can perform multiple steps toward a goal.
+Agents,Why are write actions risky?,Write actions can modify external systems send messages delete data make purchases or trigger other consequences. They require validation authorization and least-privilege access.
+Prompting,What is prompt engineering?,Prompt engineering changes the instructions and context supplied to a model without changing its internal parameters.
+Prompting,What is prompt injection?,Prompt injection places malicious or conflicting instructions in user input or retrieved content to manipulate model behaviour.
+Evaluation,What is retrieval precision?,Retrieval precision is the proportion of retrieved items that are relevant to the query.
+Evaluation,What is retrieval recall?,Retrieval recall is the proportion of all relevant items that the retrieval system successfully returns.
+Evaluation,What is NDCG?,Normalized discounted cumulative gain evaluates ranked retrieval results and rewards systems that place highly relevant items near the top.
+Evaluation,What is perplexity?,Perplexity measures how uncertain a language model is when predicting tokens. Lower perplexity does not necessarily imply better factuality.
+Tools,What is function calling?,Function calling allows a model to produce structured arguments for developer-defined tools that application code then executes.
+Tools,What is a capability-extension tool?,A capability-extension tool gives a model an ability it does not reliably have by itself such as calculation or code execution.
+Tools,What is a knowledge-augmentation tool?,A knowledge-augmentation tool gives a model access to external information such as a database document collection API or web search.
+Safety,What is least-privilege access?,Least privilege means giving an agent only the permissions required for its current task.
+Memory,How can a chatbot manage long conversations?,A chatbot can retain a recent message window summarize older turns or store selected facts separately.
+Embeddings,What is an embedding?,An embedding is a numerical vector representing features or meaning of an item such as text.
+
